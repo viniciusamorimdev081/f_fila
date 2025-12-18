@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atendimento Prioritário</title>
+    <style>
+        /* Configurações Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 500px;
+            text-align: center;
+            border: 1px solid #333;
+            padding: 40px 30px;
+            border-radius: 8px;
+            background-color: #0a0a0a;
+        }
+
+        /* Tipografia */
+        h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            letter-spacing: -0.5px;
+            color: #ffffff;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #a0a0a0;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        span.highlight {
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        /* Botão */
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #000000;
+            text-decoration: none;
+            padding: 18px 32px;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #cccccc;
+            transform: translateY(-2px);
+        }
+
+        /* Detalhe Estético */
+        .divider {
+            height: 1px;
+            width: 50px;
+            background-color: #333;
+            margin: 0 auto 30px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 480px) {
+            h1 { font-size: 1.5rem; }
+            p { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="divider"></div>
+        
+        <h1>Quer furar a fila e ser atendido(a) primeiro?</h1>
+        
+        <p>
+            Arquitetos, engenheiros e profissionais da cidade que entram em contato direto pelo 
+            <span class="highlight">WhatsApp</span> têm prioridade no atendimento e recebem as orientações antes do restante da lista.
+        </p>
+
+        <p style="margin-bottom: 15px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">
+            👉 Clique no botão abaixo:
+        </p>
+
+        <a href="https://wa.me/555496403699" class="btn-whatsapp" target="_blank">
+            🔥 Quero furar a fila no WhatsApp
+        </a>
+    </div>
+
+</body>
+</html>
